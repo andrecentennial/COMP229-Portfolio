@@ -18,6 +18,8 @@ jobs:
       - run: npm install
       - run: npm test
       - run: npm run build
+      - run: npm run dev -- --host 127.0.0.1 > /tmp/vite.log 2>&1 &
+      - run: npx cypress run
   backend:
     runs-on: ubuntu-latest
     defaults:
