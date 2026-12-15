@@ -25,7 +25,8 @@
 ## Assignment 4 — Testing, performance, deployment and CI/CD
 - [x] Vitest + React Testing Library component test
 - [x] Cypress E2E starter test
-- [x] GitHub Actions CI workflow
+- [x] GitHub Actions CI workflow (frontend tests, build, Cypress; backend auth/role tests)
+- [x] Backend tests: 9 node:test + supertest checks for signup, signin, 401/403/admin access
 - [x] Production build scripts and performance-conscious Vite build
 - [ ] Install dependencies and run unit, E2E and production build checks locally
 - [ ] Capture Cypress recording/video and screenshots from actual runs
